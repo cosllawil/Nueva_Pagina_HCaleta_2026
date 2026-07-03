@@ -1,0 +1,31 @@
+CREATE VIEW Vista_TarifarioProcedimientos
+AS
+SELECT
+    f.idProducto,
+    f.Codigo,
+    f.Nombre AS Procedimiento,
+    tt.TipoTarifa,
+
+    CAST(p.PrecioUnitario AS DECIMAL(10,2)) AS PrecioParticular,
+    CAST(s.PrecioUnitario AS DECIMAL(10,2)) AS PrecioSIS,
+    CAST(so.PrecioUnitario AS DECIMAL(10,2)) AS PrecioSOAT
+
+FROM FactCatalogoServicios f
+
+LEFT JOIN TiposTarifaCpt ttc
+    ON f.idProducto = ttc.idProductoCpt
+
+LEFT JOIN TiposTarifa tt
+    ON ttc.idTipoTarifa = tt.idTipoTarifa
+
+LEFT JOIN CPT p
+    ON f.Codigo COLLATE DATABASE_DEFAULT =
+       p.codigoCPT COLLATE DATABASE_DEFAULT
+
+LEFT JOIN CPTSis s
+    ON f.Codigo COLLATE DATABASE_DEFAULT =
+       s.codigo COLLATE DATABASE_DEFAULT
+
+LEFT JOIN CPTSOAT so
+    ON f.Codigo COLLATE DATABASE_DEFAULT =
+       so.codigo COLLATE DATABASE_DEFAULT;

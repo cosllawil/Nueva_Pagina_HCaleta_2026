@@ -1,0 +1,512 @@
+/* hclinica.css */
+.hclinica-section {
+    padding: 20px 0;
+    background-color: #f4f7f9;
+    min-height: calc(100vh - 200px);
+}
+
+.hclinica-banner-container {
+    max-width: 950px;
+    width: 95%;
+    margin: 0 auto 15px auto;
+}
+
+.hclinica-banner {
+    background: linear-gradient(135deg, #062863 0%, #0a58ca 100%);
+    border-radius: 16px;
+    padding: 30px 45px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(6, 40, 99, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.hclinica-banner-icon {
+    position: absolute;
+    right: 10px;
+    bottom: -40px;
+    font-size: 150px;
+    color: rgba(255, 255, 255, 0.05);
+    transform: rotate(-10deg);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.hclinica-banner-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hclinica-banner-title {
+    font-size: 34px;
+    font-weight: 800;
+    margin: 0 0 15px 0;
+    line-height: 1.2;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.hclinica-banner-text {
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.6;
+    margin-bottom: 0;
+    max-width: 650px;
+}
+
+.hclinica-container {
+    max-width: 950px;
+    width: 95%;
+    margin: 0 auto;
+    padding: 25px 40px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+    box-sizing: border-box;
+}
+
+.hclinica-container * {
+    box-sizing: border-box;
+}
+
+.hclinica-search-box {
+    padding: 10px;
+}
+
+.hclinica-search-title {
+    color: #062863;
+    font-weight: 700;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #f1f5f9;
+    padding-bottom: 15px;
+}
+
+.hclinica-search-selector {
+    margin-bottom: 25px;
+    background: #f8fafc;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    display: inline-flex;
+    gap: 30px;
+}
+
+.hclinica-radio-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.hclinica-radio-input {
+    width: 18px;
+    height: 18px;
+    accent-color: #0d6efd;
+}
+
+.hclinica-form-row {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr auto;
+    gap: 20px;
+    align-items: end;
+    margin-bottom: 32px;
+}
+
+.hclinica-form-col {
+    position: relative;
+}
+
+.hclinica-form-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    color: #64748b;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.hclinica-form-input {
+    width: 100%;
+    height: 45px;
+    padding: 10px 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: border 0.3s;
+}
+
+.hclinica-form-input:focus {
+    border-color: #3b82f6 !important;
+}
+
+.hclinica-form-input.has-error {
+    border-color: #ef4444 !important;
+}
+
+.hclinica-form-error {
+    color: #ef4444;
+    font-size: 12.5px;
+    margin-top: 4px;
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    white-space: nowrap;
+}
+
+.hclinica-btn-search {
+    background: linear-gradient(135deg, #0d6efd 0%, #0056b3 100%);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(13, 110, 253, 0.3);
+    font-size: 14px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+}
+
+.hclinica-btn-search:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(13, 110, 253, 0.4);
+}
+
+.hclinica-btn-search i {
+    margin-right: 8px;
+}
+
+.hclinica-alert-info {
+    background: #f0f9ff;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #0284c7;
+    margin-top: 25px;
+}
+
+.hclinica-alert-info i {
+    margin-right: 5px;
+}
+
+#resultados_container {
+    display: none;
+    width: 100%;
+    margin-top: 15px;
+}
+
+.hclinica-results-card {
+    background: white;
+    border-radius: 12px;
+    border: 1px solid #cbd5e1;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.hclinica-results-header {
+    padding: 15px 20px;
+    background: #f8fafc;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.hclinica-results-title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #334155;
+}
+
+.table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 5px;
+    scrollbar-width: thin;
+    /* Para Firefox */
+    scrollbar-color: #cbd5e1 #f8fafc;
+}
+
+.table-responsive::-webkit-scrollbar {
+    height: 8px;
+    -webkit-appearance: none;
+}
+
+.table-responsive::-webkit-scrollbar-track {
+    background: #f8fafc;
+    border-radius: 4px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+.hclinica-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.hclinica-table thead {
+    background: #f1f5f9;
+    color: #475569;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.hclinica-table th {
+    padding: 12px 20px;
+    border-bottom: 2px solid #e2e8f0;
+    white-space: nowrap;
+}
+
+.hclinica-table th.col-direccion {
+    min-width: 250px;
+}
+
+.hclinica-table tbody {
+    font-size: 14px;
+    color: #334155;
+}
+
+.hclinica-table tbody tr {
+    transition: all 0.3s ease;
+}
+
+.hclinica-table tbody tr:hover {
+    background-color: #f8fafc;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transform: translateY(-2px);
+    z-index: 1;
+    position: relative;
+}
+
+.hclinica-table td {
+    padding: 12px 20px;
+}
+
+.hclinica-table td.col-nowrap {
+    white-space: nowrap;
+}
+
+.hclinica-pagination {
+    display: none;
+    padding: 15px 20px;
+    background: #f8fafc;
+    border-top: 1px solid #e2e8f0;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hclinica-pagination-info {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.hclinica-pagination-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.hclinica-btn-page {
+    padding: 6px 12px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #475569;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.hclinica-btn-page:hover:not(:disabled) {
+    background: #f1f5f9;
+}
+
+#loading_container {
+    display: none;
+    width: 100%;
+    margin-top: 15px;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hclinica-loading-icon {
+    color: #3b82f6;
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.hclinica-loading-text {
+    color: #475569;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.hclinica-loading-subtext {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+#validationModal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    overflow-y: auto;
+}
+
+.hclinica-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(107, 114, 128, 0.75);
+    transition: opacity 0.3s;
+    cursor: pointer;
+}
+
+.hclinica-modal-wrapper {
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    text-align: center;
+}
+
+.hclinica-modal-content {
+    position: relative;
+    background-color: white;
+    border-radius: 0.5rem;
+    text-align: left;
+    overflow: hidden;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    width: 100%;
+    max-width: 24rem;
+    margin: auto;
+    animation: modalFadeIn 0.3s ease-out;
+}
+
+.hclinica-modal-body {
+    background-color: white;
+    padding: 24px 24px 20px 24px;
+}
+
+.hclinica-modal-flex {
+    display: flex;
+    align-items: flex-start;
+}
+
+.hclinica-modal-icon-container {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    height: 48px;
+    width: 48px;
+    border-radius: 9999px;
+    background-color: #fee2e2;
+    margin-right: 16px;
+}
+
+.hclinica-modal-icon {
+    color: #dc2626;
+    font-size: 20px;
+}
+
+.hclinica-modal-text-container {
+    margin-top: 4px;
+}
+
+.hclinica-modal-title {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #111827;
+    margin-bottom: 8px;
+}
+
+.hclinica-modal-message {
+    font-size: 0.95rem;
+    color: #6b7280;
+    line-height: 1.5;
+}
+
+.hclinica-modal-footer {
+    background-color: #f9fafb;
+    padding: 12px 24px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hclinica-btn-modal {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 0.375rem;
+    border: 1px solid transparent;
+    background-color: #dc2626;
+    padding: 8px 16px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: white;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.hclinica-btn-modal:hover {
+    background-color: #b91c1c;
+}
+
+.hclinica-btn-modal i {
+    margin-right: 6px;
+}
+
+@keyframes modalFadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95) translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+/* Ajustes Responsivos para Móviles */
+@media (max-width: 768px) {
+    .hclinica-container {
+        padding: 15px 10px !important;
+        width: 95% !important;
+    }
+
+    .hclinica-search-box {
+        padding: 5px !important;
+    }
+
+    .hclinica-table th,
+    .hclinica-table td {
+        padding: 10px 12px !important;
+        font-size: 13px !important;
+    }
+
+    .hclinica-form-row {
+        gap: 15px !important;
+    }
+}

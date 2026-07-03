@@ -1,0 +1,697 @@
+/* convocatorias.css */
+.convocatorias-section {
+    padding: 20px 0;
+    background-color: #f4f7f9;
+    min-height: calc(100vh - 200px);
+}
+
+.convocatorias-banner-container {
+    max-width: 950px;
+    width: 95%;
+    margin: 0 auto 15px auto;
+}
+
+.convocatorias-banner {
+    /* Cambiamos el color al mismo tono azul de Historia Clínica */
+    background: linear-gradient(135deg, #062863 0%, #0a58ca 100%);
+    border-radius: 16px;
+    padding: 30px 45px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(6, 40, 99, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.convocatorias-banner-icon {
+    position: absolute;
+    right: 10px;
+    bottom: -40px;
+    font-size: 150px;
+    color: rgba(255, 255, 255, 0.05);
+    transform: rotate(-10deg);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.convocatorias-banner-content {
+    position: relative;
+    z-index: 1;
+}
+
+.convocatorias-banner-title {
+    font-size: 34px;
+    font-weight: 800;
+    margin: 0 0 15px 0;
+    line-height: 1.2;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.convocatorias-banner-text {
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.6;
+    margin-bottom: 0;
+    max-width: 650px;
+}
+
+.convocatorias-container {
+    max-width: 950px;
+    width: 95%;
+    margin: 0 auto;
+    padding: 25px 40px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+    box-sizing: border-box;
+}
+
+.convocatorias-container * {
+    box-sizing: border-box;
+}
+
+.convocatorias-title {
+    color: #062863;
+    font-weight: 700;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #f1f5f9;
+    padding-bottom: 15px;
+}
+
+/* ESTILOS DEL FORMULARIO Y TABLAS COPIADOS DE HCLINICA */
+.convocatorias-search-box {
+    padding: 10px;
+}
+
+.convocatorias-search-title {
+    color: #062863;
+    font-weight: 700;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #f1f5f9;
+    padding-bottom: 15px;
+}
+
+.convocatorias-search-selector {
+    margin-bottom: 25px;
+    background: #f8fafc;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    display: inline-flex;
+    gap: 30px;
+}
+
+.convocatorias-radio-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.convocatorias-radio-input {
+    width: 18px;
+    height: 18px;
+    accent-color: #0d6efd;
+}
+
+.convocatorias-form-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: flex-end;
+    margin-bottom: 32px;
+    width: 100%;
+}
+
+.convocatorias-form-col {
+    position: relative;
+    flex: 1;
+}
+
+.convocatorias-form-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    color: #64748b;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.convocatorias-form-input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: border 0.3s;
+}
+
+.convocatorias-form-input:focus {
+    border-color: #3b82f6 !important;
+}
+
+.convocatorias-form-input.has-error {
+    border-color: #ef4444 !important;
+}
+
+.convocatorias-form-error {
+    color: #ef4444;
+    font-size: 12.5px;
+    margin-top: 4px;
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    white-space: nowrap;
+}
+
+.convocatorias-btn-search {
+    background: linear-gradient(135deg, #0d6efd 0%, #0056b3 100%);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(13, 110, 253, 0.3);
+    font-size: 14px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+}
+
+.convocatorias-btn-search:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(13, 110, 253, 0.4);
+}
+
+.convocatorias-btn-search i {
+    margin-right: 8px;
+}
+
+.convocatorias-alert-info {
+    background: #f0f9ff;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #0284c7;
+    margin-top: 25px;
+}
+
+.convocatorias-alert-info i {
+    margin-right: 5px;
+}
+
+.convocatorias-results-card {
+    background: white;
+    border-radius: 12px;
+    border: 1px solid #cbd5e1;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.convocatorias-results-header {
+    padding: 15px 20px;
+    background: #f8fafc;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.convocatorias-results-title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #334155;
+}
+
+.table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 5px;
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 #f8fafc;
+}
+
+.table-responsive::-webkit-scrollbar {
+    height: 8px;
+    -webkit-appearance: none;
+}
+
+.table-responsive::-webkit-scrollbar-track {
+    background: #f8fafc;
+    border-radius: 4px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+.convocatorias-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.convocatorias-table thead {
+    background: #f1f5f9;
+    color: #475569;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.convocatorias-table th {
+    padding: 12px 20px;
+    border-bottom: 2px solid #e2e8f0;
+    white-space: nowrap;
+}
+
+.convocatorias-table tbody {
+    font-size: 14px;
+    color: #334155;
+}
+
+.convocatorias-table tbody tr {
+    transition: all 0.3s ease;
+}
+
+.convocatorias-table tbody tr:hover {
+    background-color: #f8fafc;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transform: translateY(-2px);
+    z-index: 1;
+    position: relative;
+}
+
+.convocatorias-table td {
+    padding: 12px 20px;
+    white-space: nowrap;
+}
+
+.convocatorias-table td.col-nowrap {
+    white-space: nowrap;
+}
+
+.convocatorias-table td.col-min-width {
+    min-width: 220px;
+}
+
+.convocatorias-btn-ticket {
+    background-color: #041e42;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.convocatorias-btn-ticket:hover {
+    color: white !important;
+    transform: translateY(-2px);
+}
+
+.convocatorias-pagination {
+    display: none;
+    padding: 15px 20px;
+    background: #f8fafc;
+    border-top: 1px solid #e2e8f0;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.convocatorias-pagination-info {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.convocatorias-pagination-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.convocatorias-btn-page {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 6px 12px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #475569;
+    cursor: pointer;
+    transition: all 0.2s;
+    white-space: nowrap;
+}
+
+.convocatorias-btn-page:hover:not(:disabled) {
+    background: #f1f5f9;
+}
+
+#loading_container {
+    display: none;
+    width: 100%;
+    margin-top: 15px;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.convocatorias-loading-icon {
+    color: #3b82f6;
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.convocatorias-loading-text {
+    color: #475569;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.convocatorias-loading-subtext {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.convocatorias-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(107, 114, 128, 0.75);
+    transition: opacity 0.3s;
+    cursor: pointer;
+}
+
+.convocatorias-modal-wrapper {
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    text-align: center;
+}
+
+.convocatorias-modal-content {
+    position: relative;
+    background-color: white;
+    border-radius: 0.5rem;
+    text-align: left;
+    overflow: hidden;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    width: 100%;
+    max-width: 24rem;
+    margin: auto;
+    animation: modalFadeIn 0.3s ease-out;
+}
+
+.convocatorias-modal-body {
+    background-color: white;
+    padding: 24px 24px 20px 24px;
+}
+
+.convocatorias-modal-flex {
+    display: flex;
+    align-items: flex-start;
+}
+
+.convocatorias-modal-icon-container {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    height: 48px;
+    width: 48px;
+    border-radius: 9999px;
+    background-color: #fee2e2;
+    margin-right: 16px;
+}
+
+.convocatorias-modal-icon {
+    color: #dc2626;
+    font-size: 20px;
+}
+
+.convocatorias-modal-text-container {
+    margin-top: 4px;
+}
+
+.convocatorias-modal-title {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #111827;
+    margin-bottom: 8px;
+}
+
+.convocatorias-modal-message {
+    font-size: 0.95rem;
+    color: #6b7280;
+    line-height: 1.5;
+}
+
+.convocatorias-modal-footer {
+    background-color: #f9fafb;
+    padding: 12px 24px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.convocatorias-btn-modal {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 0.375rem;
+    border: 1px solid transparent;
+    background-color: #dc2626;
+    padding: 8px 16px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: white;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.convocatorias-btn-modal:hover {
+    background-color: #b91c1c;
+}
+
+.convocatorias-btn-modal i {
+    margin-right: 6px;
+}
+
+@keyframes modalFadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95) translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+/* Ajustes Responsivos para Móviles */
+@media (max-width: 768px) {
+    .convocatorias-container {
+        padding: 15px 10px !important;
+        width: 95% !important;
+    }
+
+    .convocatorias-search-box {
+        padding: 5px !important;
+    }
+
+    .convocatorias-table th,
+    .convocatorias-table td {
+        padding: 10px 12px !important;
+        font-size: 13px !important;
+    }
+
+    .convocatorias-form-row {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px !important;
+    }
+
+    .convocatorias-form-col {
+        width: 100%;
+    }
+
+    .convocatorias-btn-search {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .convocatorias-pagination {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+/* --- MODULE TABS --- */
+.module-tabs-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+.module-tabs {
+    display: inline-flex;
+    background-color: #f8fafc;
+    border-radius: 9999px;
+    padding: 6px;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.02);
+    border: 1px solid #e2e8f0;
+}
+.module-tab {
+    padding: 10px 24px;
+    border-radius: 9999px;
+    font-weight: 700;
+    font-size: 14px;
+    color: #64748b;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+.module-tab:hover {
+    color: #0f172a;
+    text-decoration: none;
+}
+.module-tab.active {
+    background-color: #1e4b70;
+    color: #ffffff;
+    box-shadow: 0 4px 6px -1px rgba(30, 75, 112, 0.3);
+}
+/* Tabs (Reclamaciones Style) */
+.page-tabs { display: flex; justify-content: center; margin-bottom: 30px; margin-top: 15px; }
+.page-tabs-inner { display: inline-flex; background: #f8f9fa; border-radius: 30px; padding: 5px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); }
+.page-tab-btn { border: none; background: transparent; padding: 10px 25px; font-size: 15px; font-weight: 600; color: #64748b; border-radius: 25px; cursor: pointer; transition: all 0.3s; text-decoration: none; display: inline-block; }
+.page-tab-btn:hover { color: #475569; text-decoration: none; }
+.page-tab-btn.active { background: #1e4b70; color: white; box-shadow: 0 4px 10px rgba(30, 75, 112, 0.2); }
+.page-tab-btn.active:hover { color: white; text-decoration: none; }
+
+/* ESTILOS PARA SELECT2 Y HOMOLOGAR CON EL FORMULARIO */
+.select2-container--default .select2-selection--single {
+    height: 45px !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 8px !important;
+    background-color: #fff;
+    transition: border 0.3s;
+}
+
+.select2-container--default .select2-selection--single:focus,
+.select2-container--open .select2-selection--single {
+    border-color: #3b82f6 !important;
+    outline: none !important;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+    font-size: 14px;
+    color: #334155 !important;
+    padding-left: 15px !important;
+    padding-right: 30px !important;
+    line-height: 43px !important;
+    text-align: left !important;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__arrow {
+    height: 43px !important;
+    right: 10px !important;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__clear {
+    height: 43px !important;
+    line-height: 43px !important;
+    margin-right: 30px !important;
+    color: #94a3b8 !important;
+    font-size: 18px !important;
+    float: right !important;
+}
+
+/* Dropdown list styling */
+.select2-dropdown {
+    border: 1px solid #3b82f6 !important;
+    border-radius: 8px !important;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+    overflow: hidden;
+    margin-top: 5px;
+}
+
+.select2-search--dropdown .select2-search__field {
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 6px !important;
+    padding: 8px 12px !important;
+    font-size: 14px;
+}
+
+.select2-search--dropdown .select2-search__field:focus {
+    border-color: #3b82f6 !important;
+    outline: none !important;
+}
+
+.select2-results__option {
+    padding: 10px 15px !important;
+    font-size: 14px;
+    color: #334155;
+    text-align: left !important;
+    white-space: normal !important;
+    word-break: break-word;
+}
+
+.select2-container--default .select2-results__option--highlighted[aria-selected],
+.select2-container--default .select2-results__option--highlighted.select2-results__option--selectable {
+    background-color: #eff6ff !important;
+    color: #1d4ed8 !important;
+}
+
+.select2-container--default .select2-results__option[aria-selected=true] {
+    background-color: #f1f5f9 !important;
+    color: #0f172a !important;
+    font-weight: 600;
+}
+
+/* Scrollbar personalizado delgado y elegante para Select2 */
+.select2-results__options::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+.select2-results__options::-webkit-scrollbar-track {
+    background: #f8fafc;
+    border-radius: 4px;
+}
+
+.select2-results__options::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+.select2-results__options::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Error state for Select2 */
+.has-error + .select2-container--default .select2-selection--single {
+    border-color: #ef4444 !important;
+}
+

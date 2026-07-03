@@ -1,0 +1,408 @@
+/* procedimiento.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+.procedimiento-section {
+    padding: 20px 0;
+    background-color: #f4f7f9;
+    min-height: calc(100vh - 350px);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Banner Cabecera */
+.procedimiento-banner-container {
+    max-width: 950px;
+    width: 95%;
+    margin: 0 auto 15px auto;
+}
+
+.procedimiento-banner {
+    background: linear-gradient(135deg, #062863 0%, #0a58ca 100%);
+    border-radius: 16px;
+    padding: 30px 45px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(6, 40, 99, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.procedimiento-banner-icon {
+    position: absolute;
+    right: 10px;
+    bottom: -40px;
+    font-size: 150px;
+    color: rgba(255, 255, 255, 0.05);
+    transform: rotate(-10deg);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.procedimiento-banner-content {
+    position: relative;
+    z-index: 1;
+}
+
+.procedimiento-banner-title {
+    font-size: 34px;
+    font-weight: 800;
+    margin: 0 0 15px 0;
+    line-height: 1.2;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.procedimiento-banner-text {
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.6;
+    margin-bottom: 0;
+    max-width: 650px;
+}
+
+/* Contenedor Principal */
+.procedimiento-container {
+    max-width: 950px;
+    width: 95%;
+    margin: 0 auto;
+    padding: 25px 40px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+    box-sizing: border-box;
+}
+
+.procedimiento-container * {
+    box-sizing: border-box;
+}
+
+.procedimiento-title {
+    color: #062863;
+    font-weight: 700;
+    margin-bottom: 25px;
+    font-size: 22px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 2px solid #f1f5f9;
+    padding-bottom: 15px;
+}
+
+/* Buscador Formulario */
+.procedimiento-search-box {
+    padding: 10px;
+}
+
+.procedimiento-form-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: flex-end;
+    margin-bottom: 32px;
+    width: 100%;
+}
+
+.procedimiento-form-col {
+    position: relative;
+    flex: 1;
+}
+
+.procedimiento-form-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    color: #475569;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.procedimiento-form-input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: border 0.3s;
+}
+
+.procedimiento-form-input:focus {
+    border-color: #3b82f6 !important;
+}
+
+.procedimiento-form-input.has-error {
+    border-color: #ef4444 !important;
+}
+
+.procedimiento-btn-search {
+    background: linear-gradient(135deg, #0d6efd 0%, #0056b3 100%);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(13, 110, 253, 0.3);
+    font-size: 14px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    white-space: nowrap;
+}
+
+.procedimiento-btn-search:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(13, 110, 253, 0.4);
+}
+
+.procedimiento-btn-search i {
+    margin-right: 8px;
+}
+
+/* Info Alert */
+.procedimiento-alert-info {
+    background: #f0f9ff;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #0284c7;
+    margin-top: 25px;
+}
+
+.procedimiento-alert-icon {
+    margin-right: 5px;
+}
+
+.procedimiento-info-footer {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    color: #475569;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* Tabla de Procedimientos */
+.table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 5px;
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 #f8fafc;
+    margin-top: 20px;
+}
+
+.table-responsive::-webkit-scrollbar {
+    height: 8px;
+    -webkit-appearance: none;
+}
+
+.table-responsive::-webkit-scrollbar-track {
+    background: #f8fafc;
+    border-radius: 4px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+.procedimiento-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.procedimiento-table thead {
+    background: #f1f5f9;
+    color: #475569;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.procedimiento-table th {
+    padding: 12px 20px;
+    border-bottom: 2px solid #e2e8f0;
+    white-space: nowrap;
+}
+
+.procedimiento-table tbody {
+    font-size: 14px;
+    color: #334155;
+}
+
+.procedimiento-table tbody tr {
+    transition: all 0.3s ease;
+}
+
+.procedimiento-table tbody tr:hover {
+    background-color: #f8fafc;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transform: translateY(-2px);
+    z-index: 1;
+    position: relative;
+}
+
+.procedimiento-table td {
+    padding: 12px 20px;
+    vertical-align: middle;
+}
+
+/* Paginación */
+.procedimiento-pagination {
+    display: none;
+    padding: 15px 20px;
+    background: #f8fafc;
+    border-top: 1px solid #e2e8f0;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.procedimiento-pagination-info {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.procedimiento-pagination-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.procedimiento-btn-page {
+    padding: 6px 12px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #475569;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.procedimiento-btn-page:hover:not(:disabled) {
+    background: #f1f5f9;
+}
+
+.procedimiento-btn-page:first-child,
+.procedimiento-btn-page:last-child {
+    width: auto;
+    padding: 0 12px;
+    gap: 6px;
+}
+
+/* Loader */
+.procedimiento-loading-icon {
+    font-size: 40px;
+    color: #3b82f6;
+    margin-bottom: 15px;
+}
+
+.procedimiento-loading-text {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0f172a;
+    margin-bottom: 5px;
+}
+
+.procedimiento-loading-subtext {
+    font-size: 14px;
+    color: #64748b;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .procedimiento-banner {
+        padding: 25px 30px;
+    }
+    
+    .procedimiento-banner-title {
+        font-size: 26px;
+    }
+    
+    .procedimiento-container {
+        padding: 20px 25px;
+    }
+    
+    .procedimiento-form-row {
+        flex-direction: column;
+    }
+    
+    .procedimiento-btn-search {
+        width: 100%;
+    }
+    
+    .procedimiento-pagination {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+/* Autocomplete list */
+.procedimiento-autocomplete-list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 99;
+    background-color: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    max-height: 250px;
+    overflow-y: auto;
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    display: none;
+}
+.procedimiento-autocomplete-list li {
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #334155;
+    border-bottom: 1px solid #f1f5f9;
+    display: flex;
+    align-items: center;
+}
+.procedimiento-autocomplete-list li:last-child {
+    border-bottom: none;
+}
+.procedimiento-autocomplete-list li:hover, .procedimiento-autocomplete-list li.autocomplete-active {
+    background-color: #eff6ff;
+    color: #1d4ed8;
+}
+.procedimiento-autocomplete-list li i {
+    color: #94a3b8;
+    margin-right: 10px;
+}
+.procedimiento-autocomplete-list li:hover i, .procedimiento-autocomplete-list li.autocomplete-active i {
+    color: #3b82f6;
+}
+/* Card de Resultados (Estilo de HClinica) */
+.procedimiento-results-card {
+    background: white;
+    border-radius: 12px;
+    border: 1px solid #cbd5e1;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+.procedimiento-results-header {
+    padding: 15px 20px;
+    background: #f8fafc;
+    border-bottom: 1px solid #e2e8f0;
+}
+.procedimiento-results-title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #334155;
+}

@@ -1,0 +1,884 @@
+/* cuposdisponibles.css */
+.cuposdisponibles-section {
+    padding: 20px 0;
+    background-color: #f4f7f9;
+    min-height: calc(100vh - 200px);
+}
+
+.cuposdisponibles-banner-container {
+    max-width: 950px;
+    width: 95%;
+    margin: 0 auto 15px auto;
+}
+
+.cuposdisponibles-banner {
+    background: linear-gradient(135deg, #062863 0%, #0a58ca 100%);
+    border-radius: 16px;
+    padding: 30px 45px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(6, 40, 99, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.cuposdisponibles-banner-icon {
+    position: absolute;
+    right: 10px;
+    bottom: -40px;
+    font-size: 150px;
+    color: rgba(255, 255, 255, 0.05);
+    transform: rotate(-10deg);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.cuposdisponibles-banner-content {
+    position: relative;
+    z-index: 1;
+}
+
+.cuposdisponibles-banner-title {
+    font-size: 34px;
+    font-weight: 800;
+    margin: 0 0 15px 0;
+    line-height: 1.2;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.cuposdisponibles-banner-text {
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.6;
+    margin-bottom: 0;
+    max-width: 650px;
+}
+
+.cuposdisponibles-container {
+    max-width: 950px;
+    width: 95%;
+    margin: 0 auto;
+    padding: 25px 40px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+    box-sizing: border-box;
+}
+
+.cuposdisponibles-container * {
+    box-sizing: border-box;
+}
+
+.cuposdisponibles-title {
+    color: #062863;
+    font-weight: 700;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #f1f5f9;
+    padding-bottom: 15px;
+}
+
+.cuposdisponibles-search-box {
+    padding: 10px;
+}
+
+.cuposdisponibles-form-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) auto;
+    gap: 20px;
+    align-items: end;
+    margin-bottom: 32px;
+}
+
+.cuposdisponibles-form-col {
+    position: relative;
+}
+
+.cuposdisponibles-form-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    color: #64748b;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.cuposdisponibles-form-input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: border 0.3s;
+}
+
+.cuposdisponibles-form-input:focus {
+    border-color: #3b82f6 !important;
+}
+
+.cuposdisponibles-form-input.has-error {
+    border-color: #ef4444 !important;
+}
+
+.cuposdisponibles-form-error {
+    color: #ef4444;
+    font-size: 12.5px;
+    margin-top: 4px;
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    white-space: nowrap;
+}
+
+.cuposdisponibles-btn-search {
+    background: linear-gradient(135deg, #0d6efd 0%, #0056b3 100%);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(13, 110, 253, 0.3);
+    font-size: 14px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+}
+
+.cuposdisponibles-btn-search:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(13, 110, 253, 0.4);
+}
+
+.cuposdisponibles-btn-search i {
+    margin-right: 8px;
+}
+
+.cuposdisponibles-alert-info {
+    background: #f0f9ff;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #0284c7;
+    margin-top: 25px;
+}
+
+.cuposdisponibles-alert-info i {
+    margin-right: 5px;
+}
+
+.cuposdisponibles-results-card {
+    background: white;
+    border-radius: 12px;
+    border: 1px solid #cbd5e1;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.cuposdisponibles-results-header {
+    padding: 15px 20px;
+    background: #f8fafc;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.cuposdisponibles-results-title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #334155;
+}
+
+.table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 5px;
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 #f8fafc;
+}
+
+.table-responsive::-webkit-scrollbar {
+    height: 8px;
+    -webkit-appearance: none;
+}
+
+.table-responsive::-webkit-scrollbar-track {
+    background: #f8fafc;
+    border-radius: 4px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+.cuposdisponibles-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.cuposdisponibles-table thead {
+    background: #f1f5f9;
+    color: #475569;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.cuposdisponibles-table th {
+    padding: 12px 20px;
+    border-bottom: 2px solid #e2e8f0;
+    white-space: nowrap;
+}
+
+.cuposdisponibles-table tbody {
+    font-size: 14px;
+    color: #334155;
+}
+
+.cuposdisponibles-table td {
+    padding: 12px 20px;
+    white-space: nowrap;
+}
+
+.cuposdisponibles-pagination {
+    display: none;
+    padding: 15px 20px;
+    background: #f8fafc;
+    border-top: 1px solid #e2e8f0;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cuposdisponibles-pagination-info {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.cuposdisponibles-pagination-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.cuposdisponibles-btn-page {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 6px 12px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #475569;
+    cursor: pointer;
+    transition: all 0.2s;
+    white-space: nowrap;
+}
+
+.cuposdisponibles-btn-page:hover:not(:disabled) {
+    background: #f1f5f9;
+}
+
+.cuposdisponibles-loading-icon {
+    color: #3b82f6;
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.cuposdisponibles-loading-text {
+    color: #475569;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.cuposdisponibles-loading-subtext {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.cuposdisponibles-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(107, 114, 128, 0.75);
+    transition: opacity 0.3s;
+    cursor: pointer;
+}
+
+.cuposdisponibles-modal-wrapper {
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    text-align: center;
+}
+
+.cuposdisponibles-modal-content {
+    position: relative;
+    background-color: white;
+    border-radius: 0.5rem;
+    text-align: left;
+    overflow: hidden;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    width: 100%;
+    max-width: 24rem;
+    margin: auto;
+    animation: modalFadeIn 0.3s ease-out;
+}
+
+.cuposdisponibles-modal-body {
+    background-color: white;
+    padding: 24px 24px 20px 24px;
+}
+
+.cuposdisponibles-modal-flex {
+    display: flex;
+    align-items: flex-start;
+}
+
+.cuposdisponibles-modal-icon-container {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    height: 48px;
+    width: 48px;
+    border-radius: 9999px;
+    background-color: #fee2e2;
+    margin-right: 16px;
+}
+
+.cuposdisponibles-modal-icon {
+    color: #dc2626;
+    font-size: 20px;
+}
+
+.cuposdisponibles-modal-text-container {
+    margin-top: 4px;
+}
+
+.cuposdisponibles-modal-title {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #111827;
+    margin-bottom: 8px;
+}
+
+.cuposdisponibles-modal-message {
+    font-size: 0.95rem;
+    color: #6b7280;
+    line-height: 1.5;
+}
+
+.cuposdisponibles-modal-footer {
+    background-color: #f9fafb;
+    padding: 12px 24px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.cuposdisponibles-btn-modal {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 0.375rem;
+    border: 1px solid transparent;
+    background-color: #dc2626;
+    padding: 8px 16px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: white;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.cuposdisponibles-btn-modal:hover {
+    background-color: #b91c1c;
+}
+
+.cuposdisponibles-btn-modal i {
+    margin-right: 6px;
+}
+
+@keyframes modalFadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95) translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+/* NUEVOS ESTILOS PARA TARJETAS DE TURNOS */
+.turno-block {
+    margin-bottom: 25px;
+    background: #ffffff;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    overflow: hidden;
+}
+
+.turno-block.manana {
+    background: #dbeafe; /* blue-100 */
+}
+
+.turno-block.tarde {
+    background: #fef3c7; /* amber-100 */
+}
+
+.turno-block.procedimiento {
+    background: #dcfce7; /* green-100 */
+}
+
+.turno-block.procedimiento-tarde {
+    background: #fce7f3; /* pink-100 */
+}
+
+.turno-block:last-child {
+    margin-bottom: 0;
+}
+
+.turno-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.turno-header.manana {
+    background: #dbeafe; /* blue-100 */
+    color: #1e3a8a;
+}
+
+.turno-header.tarde {
+    background: #fef3c7; /* amber-100 */
+    color: #92400e;
+}
+
+.turno-header.procedimiento {
+    background: #dcfce7; /* green-100 */
+    color: #166534;
+}
+
+.turno-header.procedimiento-tarde {
+    background: #fce7f3; /* pink-100 */
+    color: #9d174d;
+}
+
+.turno-header i {
+    margin-right: 10px;
+    font-size: 22px;
+}
+
+.turno-badge-total {
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.turno-header.manana .turno-badge-total {
+    background: #dbeafe; /* blue-100 */
+    color: #1d4ed8;
+}
+
+.turno-header.tarde .turno-badge-total {
+    background: #fef3c7; /* amber-100 */
+    color: #b45309;
+}
+
+.turno-header.procedimiento .turno-badge-total {
+    background: #dcfce7; /* green-100 */
+    color: #15803d;
+}
+
+.turno-header.procedimiento-tarde .turno-badge-total {
+    background: #fce7f3; /* pink-100 */
+    color: #be185d;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 25px;
+    background: transparent;
+}
+
+.doc-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+    border: 1px solid #f1f5f9;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.doc-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.doc-card-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+.doc-card-icon.manana {
+    background: #dbeafe; /* blue-100 */
+    color: #2563eb;
+}
+
+.doc-card-icon.tarde {
+    background: #fef3c7; /* amber-100 */
+    color: #d97706;
+}
+
+.doc-card-icon.procedimiento {
+    background: #dcfce7; /* green-100 */
+    color: #16a34a;
+}
+
+.doc-card-icon.procedimiento-tarde {
+    background: #fce7f3; /* pink-100 */
+    color: #db2777;
+}
+
+.doc-card-info {
+    flex-grow: 1;
+    min-width: 0;
+}
+
+.doc-card-title {
+    font-size: 14px;
+    font-weight: 800;
+    color: #1e293b;
+    margin: 0 0 8px 0;
+    line-height: 1.3;
+}
+
+.doc-card-doctor {
+    font-size: 12px;
+    color: #64748b;
+    margin: 0 0 5px 0;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.doc-card-shift {
+    font-size: 11px;
+    color: #94a3b8;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.doc-card-badge {
+    text-align: center;
+    flex-shrink: 0;
+    margin-left: 15px;
+}
+
+.badge-circle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 5px auto;
+}
+
+.badge-circle.disponible {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.badge-circle.sincupos {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.badge-number {
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.badge-text-small {
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.badge-status {
+    font-size: 10px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 10px;
+}
+
+.badge-status.disponible {
+    background: #dcfce7;
+    color: #16a34a;
+    border: 1px solid #bbf7d0;
+}
+
+.badge-status.sincupos {
+    background: #fee2e2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+}
+
+/* ESTILOS PARA SELECT2 Y HOMOLOGAR CON EL FORMULARIO */
+.select2-container--default .select2-selection--single {
+    height: 45px !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 8px !important;
+    background-color: #fff;
+    transition: border 0.3s;
+}
+
+.select2-container--default .select2-selection--single:focus,
+.select2-container--open .select2-selection--single {
+    border-color: #3b82f6 !important;
+    outline: none !important;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+    font-size: 14px;
+    color: #334155 !important;
+    padding-left: 15px !important;
+    padding-right: 30px !important;
+    line-height: 43px !important;
+    text-align: left !important;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__arrow {
+    height: 43px !important;
+    right: 10px !important;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__clear {
+    height: 43px !important;
+    line-height: 43px !important;
+    margin-right: 30px !important;
+    color: #94a3b8 !important;
+    font-size: 18px !important;
+    float: right !important;
+}
+
+/* Dropdown list styling */
+.select2-dropdown {
+    border: 1px solid #3b82f6 !important;
+    border-radius: 8px !important;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+    overflow: hidden;
+    margin-top: 5px;
+}
+
+.select2-search--dropdown .select2-search__field {
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 6px !important;
+    padding: 8px 12px !important;
+    font-size: 14px;
+}
+
+.select2-search--dropdown .select2-search__field:focus {
+    border-color: #3b82f6 !important;
+    outline: none !important;
+}
+
+.select2-results__option {
+    padding: 10px 15px !important;
+    font-size: 14px;
+    color: #334155;
+    text-align: left !important;
+    white-space: normal !important;
+    word-break: break-word;
+}
+
+.select2-container--default .select2-results__option--highlighted[aria-selected],
+.select2-container--default .select2-results__option--highlighted.select2-results__option--selectable {
+    background-color: #eff6ff !important;
+    color: #1d4ed8 !important;
+}
+
+.select2-container--default .select2-results__option[aria-selected=true] {
+    background-color: #f1f5f9 !important;
+    color: #0f172a !important;
+    font-weight: 600;
+}
+
+/* Scrollbar personalizado delgado y elegante para Select2 */
+.select2-results__options::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+.select2-results__options::-webkit-scrollbar-track {
+    background: #f8fafc;
+    border-radius: 4px;
+}
+
+.select2-results__options::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+.select2-results__options::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Error state for Select2 */
+.has-error + .select2-container--default .select2-selection--single {
+    border-color: #ef4444 !important;
+}
+
+/* NOTA INFORMATIVA INFERIOR */
+.cuposdisponibles-footer-note {
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    color: #0284c7;
+    padding: 12px 18px;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cuposdisponibles-footer-note i {
+    color: #0284c7;
+    font-size: 16px;
+}
+
+@media (max-width: 768px) {
+    .cuposdisponibles-container {
+        padding: 15px 15px !important;
+        width: 95% !important;
+    }
+
+    .cuposdisponibles-form-row {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px !important;
+    }
+
+    .cuposdisponibles-form-col {
+        width: 100%;
+    }
+
+    .cuposdisponibles-btn-search {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .turno-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    /* Hacer el banner responsivo en móviles */
+    .cuposdisponibles-banner {
+        padding: 25px 20px;
+    }
+    .cuposdisponibles-banner-title {
+        font-size: 26px;
+    }
+    .cuposdisponibles-banner-icon {
+        font-size: 100px;
+        bottom: -25px;
+        right: -5px;
+        opacity: 0.5;
+    }
+
+    /* Ajustes para que la tarjeta de médico no se corte en móviles */
+    .doc-card {
+        padding: 15px 12px;
+        position: relative;
+        align-items: center; /* Mantener icono centrado con info si es posible */
+    }
+    .doc-card-icon {
+        margin-right: 12px;
+        width: 45px;
+        height: 45px;
+        font-size: 20px;
+    }
+    .doc-card-badge {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        right: 12px;
+        margin-left: 0;
+    }
+    .doc-card-info {
+        padding-right: 60px; /* Dar espacio para el badge flotante */
+        width: 100%;
+        word-break: break-word;
+    }
+    .badge-circle {
+        width: 45px;
+        height: 45px;
+    }
+    .badge-number {
+        font-size: 18px;
+    }
+    .doc-card-title {
+        font-size: 13px;
+        line-height: 1.4;
+    }
+    .doc-card-doctor, .doc-card-shift {
+        font-size: 11px;
+    }
+}
+
+/* Optimización para pantallas grandes (MacBooks, Monitores HD) */
+
+    
+    .cards-grid {
+        grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    }
+}
+

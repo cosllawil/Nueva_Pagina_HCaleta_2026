@@ -1,0 +1,26 @@
+
+sirve para crear la vista de Vista_Stock en SISGALENPLUS para mostrar en la pagina web farmacia
+-----------------------------------------------------------------------------------------
+
+CREATE VIEW dbo.vw_PortalFarmaciaStock AS
+SELECT
+    fs.IdProducto,
+    f.Codigo,
+    f.Nombre,
+    ISNULL(f.NombreComercial, '') AS NombreComercial,
+    ISNULL(f.Concentracion, '') AS Concentracion,
+    ISNULL(f.FormaFarmaceutica, '') AS FormaFarmaceutica,
+    ISNULL(f.Presentacion, '') AS Presentacion,
+    SUM(ISNULL(fs.Cantidad, 0)) AS Stock,
+    MAX(GETDATE()) AS FechaActualizacion
+FROM FarmaciaSaldo fs
+INNER JOIN FactCatalogoBienesInsumos f
+    ON fs.IdProducto = f.IdProducto
+GROUP BY
+    fs.IdProducto,
+    f.Codigo,
+    f.Nombre,
+    f.NombreComercial,
+    f.Concentracion,
+    f.FormaFarmaceutica,
+    f.Presentacion;

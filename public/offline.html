@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sin Conexión | Hospital La Caleta</title>
+    <link rel="stylesheet" href="/Nueva_Pagina_HCaleta_2026/public/assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .offline-container {
+            background: #fff;
+            padding: 50px 40px;
+            border-radius: 20px;
+            text-align: center;
+            max-width: 450px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .offline-container h1 {
+            color: #062863;
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .offline-container p {
+            color: #6c757d;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .searching-wifi {
+            animation: searchWifi 1.5s infinite ease-in-out;
+        }
+
+        @keyframes searchWifi {
+            0% {
+                opacity: 0.3;
+                transform: scale(0.9);
+            }
+
+            50% {
+                opacity: 1;
+                transform: scale(1.1);
+            }
+
+            100% {
+                opacity: 0.3;
+                transform: scale(0.9);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="offline-container">
+        <i class="fa-solid fa-wifi searching-wifi" style="font-size: 50px; color: #ff4757; margin-bottom: 15px;"></i>
+        <h2>No estás conectado a internet</h2>
+        <p>No podemos conectarnos con el servidor del Hospital La Caleta. Por favor verifica tu conexión Wi-Fi o datos
+            móviles.</p>
+        <button onclick="window.location.reload()" class="btn btn-primary"><i class="fa-solid fa-rotate-right"></i>
+            Volver a intentar</button>
+    </div>
+</body>
+
+</html>
